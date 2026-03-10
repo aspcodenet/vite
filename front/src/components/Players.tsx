@@ -12,10 +12,11 @@ export function Player() {
     <div>
 
       <h1>Player</h1>
-      {players.map((player) => {
-        return <div key={player.id}>{player.name}</div>
-      })}
-
+        <ul>
+            {players.map((player: any) => (
+                <li key={player.id}>{player.namn}</li>
+            ))}
+        </ul>
     </div>
   )
 }
